@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'  >
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+   <script src="/assets/js/scripts.js"></script>
+  <link rel="shortcut icon" type="image/png" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/main.css">
+  
+  
+      <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+
+    
+      
+
+  
+    <script src="https://cdn.datatables.net/3.1.8/js/dataTables.min.js"></script>
+
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.23/css/dataTables.bootstrap4.min.css">
+
+
+
+  
+
+
+  <!--
+Source - https://stackoverflow.com/a/30552322
+Posted by Chris, modified by community. See post 'Timeline' for change history
+Retrieved 2026-12-08, License - CC BY-SA 3.0
+-->
+
+
+
+</head>
+<body><toolBar>
+    <span class="toolbar-text"> Skin:</span>
+    <select name="theme-selector" id="theme-selector" onchange="changeTheme(this.value)">
+
+        
+
+        <option id="themeoption-purple-theme" value="purple-theme" 
+            selected
+            >purple</option>
+        
+
+        <option id="themeoption-flowers-theme" value="flowers-theme" >flowers</option>
+        
+
+</select>
+
+
+</toolBar><div class="spacer"></div>
+    <main aria-label="Content">
+        <hstack>
+
+    <vstack class="width-20percent side-bar"><vstack id="side-bar">
+      <div class="spacer"></div><sidebarWindow id="sitelinks">
+    <div class="title ico_sakura">
+
+        <!-- <a class="" rel="author" href="/">Hi! I&#39;m Kyana!</a> -->
+        <span class="sidebar-label">Site Map:</span>
+
+    </div>
+    <div class="content">
+        
+
+        <!----><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/"><div class="navigationbar">
+                Home 
+                <!-- <span> Home </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/resume/"><div class="navigationbar">
+                Resume 
+                <!-- <span> Resume </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/art/"><div class="navigationbar">
+                Art 
+                <!-- <span> Art </span> -->
+            </div></a></div>
+</sidebarWindow><div class="spacer"></div><!-- <div class="subwindow"> -->
+<sidebarWindow id="socials">
+    <div class="title ico_sakura">
+
+        <!-- <a class="" rel="author" href="/">Hi! I&#39;m Kyana!</a> -->
+        <span class="sidebar-label">Links:</span>
+
+    </div>
+    <vstack class="content">
+
+        
+            <a href="https://github.com/kyhite">
+                <div class="navigationbar">
+                
+                <svg class="svg-icon">
+                    <use xlink:href="/assets/minima-social-icons.svg#github"></use>
+                </svg> 
+                <span>GitHub</span>
+                </div>
+            
+            </a>
+        
+        <a href="https://substack.com/@citationredacted">
+        <div class="navigationbar">
+            
+                <!-- <svg class="svg-icon">
+                    <use xlink:href="/assets/iconassets/substack.png"></use>
+                </svg>  -->
+                <img class="svg-icon" src="/assets/iconassets/substack.png"/>
+                <span>
+                    Substack
+                </span>
+        </div></a>
+<!-- https://www.linkedin.com/in/kyana-burhite-641717202/ -->
+
+ <a href="https://www.linkedin.com/in/kyana-burhite-641717202/">
+        <div class="navigationbar">
+            <img class="svg-icon" src="/assets/iconassets/linkedIn.png"/>
+                <!-- <svg class="svg-icon">
+                    assets/iconassets/linkedIn.png
+                    <use xlink:href="/assets/iconassets/substack.png"></use>
+                </svg>  -->
+                <!-- <img class="svg-icon" src="/assets/iconassets/substack.png"/> -->
+                <span>
+                    LinkedIn
+                </span>
+        </div></a>
+
+
+    </vstack>
+    <!-- </div> -->
+</sidebarWindow><div class="spacer"></div>
+</vstack>
+</vstack>
+    <vstack class="width-80percent scrollable content">
+      <div class="spacer"></div>
+      
+    
+      <div id="table-results-container" style="background-color: white;">
+<table id="table-results" >
+
+   <thead>
+      
+      <th>Title</th>
+      
+      <th>Tags</th>
+      
+      <th>Description</th>
+      
+      <th>Link</th>
+         
+   </thead>
+   <tbody>
+   
+   <tr>
+      
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Title
+">
+Fast Democracy
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-
+Research">
+Research</span> 
+</pill>
+ 
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-Legislation Tracking
+         
+">Legislation Tracking
+         
+</span> 
+</pill>
+ 
+
+
+
+ 
+
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Description
+">
+searchable voting records, analytics and more to help you stay informed during and after legislative session.
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+<a href="
+https://fastdemocracy.com/
+         
+">Link</a>
+
+
+         </td>
+            
+         </tr>
+   
+   <tr>
+      
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Title
+">
+VoteHub
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-
+Research">
+Research</span> 
+</pill>
+ 
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-Election Maps
+         
+">Election Maps
+         
+</span> 
+</pill>
+ 
+
+
+
+ 
+
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Description
+">
+Election Coverage. iirc, they've really been making it hard to use without paying recently. :/ I could be thinking of another site though.
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+<a href="
+https://votehub.com/
+         
+">Link</a>
+
+
+         </td>
+            
+         </tr>
+   
+   <tr>
+      
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Title
+">
+Dave's Redistricting
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-
+Research">
+Research</span> 
+</pill>
+ 
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-Election Maps
+         
+">Election Maps
+         
+</span> 
+</pill>
+ 
+
+
+
+ 
+
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Description
+">
+Create Redistricting Maps for all 50 states, DC and Puerto Rico, for congress, legislatures and localities. 
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+<a href="
+https://davesredistricting.org/
+         
+">Link</a>
+
+
+         </td>
+            
+         </tr>
+   
+   <tr>
+      
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Title
+">
+Move On Mobilizers
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-
+Online Organizing">
+Online Organizing</span> 
+</pill>
+ 
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-Training">Training</span> 
+</pill>
+ 
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-Resource Repository
+         
+">Resource Repository
+         
+</span> 
+</pill>
+ 
+
+
+
+ 
+
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Description
+">
+<p>Training hub, seemingly with a focus on online organizing ?? </br> they have like, a social media page built into their website, which is pretty cool</p>
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+<a href="
+https://mobilizers.moveon.org/
+         
+">Link</a>
+
+
+         </td>
+            
+         </tr>
+   
+   <tr>
+      
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Title
+">
+VAN's Documentation
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-
+VAN">
+VAN</span> 
+</pill>
+ 
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-EveryAction
+         
+">EveryAction
+         
+</span> 
+</pill>
+ 
+
+
+
+ 
+
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Description
+">
+They just make it really hard to find for no real good reason
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+<a href="
+https://help.bonterratech.com/everyaction/s/
+         
+">Link</a>
+
+
+         </td>
+            
+         </tr>
+   
+   <tr>
+      
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Title
+">
+2026 Democrats Playbook
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-
+DNC
+         
+">
+DNC
+         
+</span> 
+</pill>
+ 
+
+
+
+ 
+
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Description
+">
+Democrats saying " we ran these pilot programs and they work really well!", but the pilot programs are just exercises of treating voters like people.
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+<a href="
+https://democrats.org/playbook/
+         
+">Link</a>
+
+
+         </td>
+            
+         </tr>
+   
+   <tr>
+      
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Title
+">
+Training For Change
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-
+Resource Repository
+         
+">
+Resource Repository
+         
+</span> 
+</pill>
+ 
+
+
+
+ 
+
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Description
+">
+Repository of training materials for organizers
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+<a href="
+https://www.trainingforchange.org/tools/
+         
+">Link</a>
+
+
+         </td>
+            
+         </tr>
+   
+   <tr>
+      
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Title
+">
+The Activist Handbook
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+ 
+ <!-- Kyana -- this thing youre importing is what you need to make the little pills -->
+<pill>
+<span class="
+resourceTable-Tags
+ pill pill-
+Resource Repository
+         
+">
+Resource Repository
+         
+</span> 
+</pill>
+ 
+
+
+
+ 
+
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+    <span class="
+resourceTable-Description
+">
+to take it from their words -- "We write guides for activists. Learn how to become an activist, plan a political campaign strategy, and start a grassroots movement - all while not burning out."
+
+         
+</span>
+
+         </td>
+         
+
+         <td>
+
+         
+            
+
+
+
+
+
+
+
+
+
+
+
+<a href="
+https://activisthandbook.org
+         
+">Link</a>
+
+
+         </td>
+            
+         </tr>
+      
+   </tbody>
+</table>
+</div>
+
+
+    <!--INCLUDE REQUIRED EXTERNAL JAVASCRIPT AND CSS LIBRARIES-->
+
+
+<script>
+   
+      new DataTable('#table-results', { pageLength: 100 });
+   //  });
+
+
+</script>
+ 
+      <div class="endpage"></div>
+
+      
+    </vstack>
+
+  </hstack>
+    </main>
+
+
+
+  </body>
+
+
+  
+
+
+
+</html>
