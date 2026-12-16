@@ -107,10 +107,11 @@
   --h3-color: #9906c5;
   --h4-color: #510c5b;
   --resume-content-color: #590e70;
-  --toolbar-text-color: #a374c7;
+  --toolbar-text-color: #d5b5df;
   --toolBar-background-color: #440a5e;
   --background-image: url("/assets/backgrounds/Pixelate1.png");
   --header-background-color: #cda2e9;
+  --toolBar-theme-background-color:#d5b5df;
 }
 
 .subwindow2, .subheader-window {
@@ -192,6 +193,7 @@ body {
   color: var(--resume-content-color);
   font-weight: normal;
   height: 100vh;
+  margin: 0px;
 }
 
 toolBar {
@@ -204,7 +206,16 @@ toolBar {
 }
 toolBar .toolbar-text {
   color: var(--toolbar-text-color);
+  font-weight: bold;
   padding: 2em;
+  padding-right: 0px;
+}
+toolBar #theme-selector {
+  background-color: var(--toolbar-text-color);
+  color: var(--toolBar-background-color);
+  font-weight: bold;
+  padding: 0.5em;
+  border-radius: 25px;
 }
 
 /* cyrillic-ext */
