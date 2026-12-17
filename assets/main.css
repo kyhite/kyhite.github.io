@@ -82,6 +82,7 @@
   --resourceTable-rowsEven-color:#4f165f;
   --pill-border: var(--resource-table-inner-border);
   --resource-table-input-border: 1px solid #873b8a;
+  --resource-table-background-color:white;
   --resource-table-outer-border: 2px solid #290743;
   --resource-table-inner-border: 1px solid #290743;
   --resourceTable-rowsEven-background: #ffe8f2;
@@ -108,7 +109,7 @@
   --h4-color: #510c5b;
   --resume-content-color: #590e70;
   --toolbar-text-color: #d5b5df;
-  --toolBar-background-color: #440a5e;
+  --toolBar-background-color: #2f0d3d;
   --background-image: url("/assets/backgrounds/Pixelate1.png");
   --header-background-color: #cda2e9;
   --toolBar-theme-background-color:#d5b5df;
@@ -466,26 +467,43 @@ li {
   align-self: center;
 }
 
-#table-results {
-  border-color: black;
+#table-results-container {
+  background-color: var(--resource-table-background-color);
+  border-width: 0px;
+}
+
+.dt-layout-row {
   padding: 1em;
-  border: var(--resource-table-outer-border);
+}
+
+#table-results {
+  width: 100%;
+}
+#table-results th {
+  border-bottom: var(--resource-table-outer-border);
 }
 #table-results tr:nth-child(odd) {
   background-color: var(--resourceTable-rowsOdd-background);
 }
-#table-results tr:nth-child(odd) td, #table-results tr:nth-child(odd) p, #table-results tr:nth-child(odd) span {
+#table-results tr:nth-child(odd) td,
+#table-results tr:nth-child(odd) p,
+#table-results tr:nth-child(odd) span {
   color: var(--resourceTable-rowsOdd-color);
 }
 #table-results tr:nth-child(even) {
   background-color: var(--resourceTable-rowsEven-background);
 }
-#table-results tr:nth-child(even) span {
+#table-results tr:nth-child(even) td,
+#table-results tr:nth-child(even) p, #table-results tr:nth-child(even) span {
   color: var(--resourceTable-rowsEven-color);
+}
+#table-results tr {
+  padding: 5px;
+  margin: 5px;
 }
 #table-results td {
   border: var(--resource-table-inner-border);
-  padding: 5px;
+  padding: 1em;
 }
 
 pill {
