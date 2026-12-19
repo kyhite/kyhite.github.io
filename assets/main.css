@@ -521,4 +521,58 @@ pill {
   border-radius: 25px;
 }
 
+.sticky-column {
+  position: sticky;
+  background: #ddd;
+  left: 0;
+}
+
+.sticky-column-2 {
+  position: sticky;
+  background: #ddd;
+  left: 50;
+}
+
+#leg-table-results {
+  width: 100%;
+}
+#leg-table-results th {
+  border: var(--resource-table-outer-border);
+}
+#leg-table-results td {
+  border: var(--resource-table-inner-border);
+}
+#leg-table-results thead {
+  position: sticky;
+  top: 0;
+  background-color: #ffffff; /* Prevents table body text from showing through */
+  z-index: 2; /* Keeps the header above scrolling content */
+}
+#leg-table-results {
+  background-color: white;
+  color: black;
+}
+
+.scrollabletable {
+  overflow-y: scroll;
+  overflow-x: scroll;
+  height: 90vh;
+}
+
+.debug-text-light {
+  color: white;
+  background-color: black;
+  padding: 5px;
+  border: 2px solid red;
+  font-size: medium;
+}
+
+.debug-text-dark {
+  color: black;
+  background-color: white;
+  padding: 5px;
+  border: 2px solid red;
+  font-size: medium;
+}
+
 /*# sourceMappingURL=main.css.map */
