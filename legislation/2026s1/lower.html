@@ -1,0 +1,4635 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'  >
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+   <script src="/assets/js/scripts.js"></script>
+  <link rel="shortcut icon" type="image/png" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/main.css">
+  <script>
+    
+  </script>
+  
+      <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+
+    
+      
+
+  
+    <script src="https://cdn.datatables.net/3.1.8/js/dataTables.min.js"></script>
+
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/3.1.8/css/dataTables.dataTables.min.css">
+  <link href="https://cdn.datatables.net/searchbuilder/2.1.1/css/searchBuilder.dataTables.min.css" rel="stylesheet">
+ 
+  <script src="https://cdn.datatables.net/searchbuilder/2.1.1/js/dataTables.searchBuilder.min.js"></script>
+    
+<link href="https://cdn.datatables.net/datetime/2.2.0/css/dataTables.dateTime.min.css" rel="stylesheet">
+ 
+<script src="https://cdn.datatables.net/datetime/2.2.0/js/dataTables.dateTime.min.js"></script>
+
+
+
+  <!-- <link href="https://cdn.datatables.net/fixedcolumns/6.1.2/js/dataTables.fixedColumns.min.js" rel="stylesheet"> -->
+ 
+<!-- <script src="https://cdn.datatables.net/fixedcolumns/6.1.2/js/fixedColumns.dataTables.min.js"></script> -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.31.0/moment.min.js"></script>
+<link href="https://cdn.datatables.net/fixedheader/5.1.2/css/fixedHeader.dataTables.min.css" rel="stylesheet">
+ 
+<script src="https://cdn.datatables.net/fixedheader/5.1.2/js/dataTables.fixedHeader.min.js"></script>
+
+
+  <!--
+Source - https://stackoverflow.com/a/30552322
+Posted by Chris, modified by community. See post 'Timeline' for change history
+Retrieved 2026-12-08, License - CC BY-SA 3.0
+-->
+
+
+
+</head>
+<body><toolBar>
+    <span class="toolbar-text"> skin: </span>
+    <select name="theme-selector" id="theme-selector" onchange="changeTheme(this.value)">
+
+        
+
+        <option id="themeoption-purple-theme" value="purple-theme" 
+            selected
+            >purple</option>
+        
+
+        <option id="themeoption-pink-theme" value="pink-theme" >pink</option>
+        
+
+</select>
+
+
+</toolBar><div class="spacer"></div>
+    <main aria-label="Content">
+        <hstack>
+
+    <vstack class="width-20percent side-bar"><vstack id="side-bar">
+      <div class="spacer"></div><sidebarWindow id="sitelinks">
+    <div class="title ico_sakura">
+
+        <!-- <a class="" rel="author" href="/">Hi! I&#39;m Kyana!</a> -->
+        <span class="sidebar-label">Site Map:</span>
+
+    </div>
+    <div class="content">
+        
+
+        <!----><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/"><div class="navigationbar">
+                Home 
+                <!-- <span> Home </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/resume/"><div class="navigationbar">
+                Resume 
+                <!-- <span> Resume </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/art/"><div class="navigationbar">
+                Art 
+                <!-- <span> Art </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/resources/"><div class="navigationbar">
+                Resources 
+                <!-- <span> Resources </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/legislation/"><div class="navigationbar">
+                Wisconsin Legislation 
+                <!-- <span> Wisconsin Legislation </span> -->
+            </div></a></div>
+</sidebarWindow><div class="spacer"></div><!-- <div class="subwindow"> -->
+<sidebarWindow id="socials">
+    <div class="title ico_sakura">
+
+        <!-- <a class="" rel="author" href="/">Hi! I&#39;m Kyana!</a> -->
+        <span class="sidebar-label">Links:</span>
+
+    </div>
+    <vstack class="content">
+
+        
+            <a href="https://github.com/kyhite">
+                <div class="navigationbar">
+                
+                <svg class="svg-icon">
+                    <use xlink:href="/assets/minima-social-icons.svg#github"></use>
+                </svg> 
+                <span>GitHub</span>
+                </div>
+            
+            </a>
+        
+        <a href="https://substack.com/@citationredacted">
+        <div class="navigationbar">
+            
+                <!-- <svg class="svg-icon">
+                    <use xlink:href="/assets/iconassets/substack.png"></use>
+                </svg>  -->
+                <img class="svg-icon" src="/assets/iconassets/substack.png"/>
+                <span>
+                    Substack
+                </span>
+        </div></a>
+<!-- https://www.linkedin.com/in/kyana-burhite-641717202/ -->
+
+ <a href="https://www.linkedin.com/in/kyana-burhite-641717202/">
+        <div class="navigationbar">
+            <img class="svg-icon" src="/assets/iconassets/linkedIn.png"/>
+                <!-- <svg class="svg-icon">
+                    assets/iconassets/linkedIn.png
+                    <use xlink:href="/assets/iconassets/substack.png"></use>
+                </svg>  -->
+                <!-- <img class="svg-icon" src="/assets/iconassets/substack.png"/> -->
+                <span>
+                    LinkedIn
+                </span>
+        </div></a>
+
+
+    </vstack>
+    <!-- </div> -->
+</sidebarWindow><div class="spacer"></div>
+</vstack>
+</vstack>
+    <vstack class="width-80percent content">
+      <div class="spacer"></div>
+      
+    
+      
+
+
+<div id="table-results-container" class="scrollabletable" >
+
+   
+
+<table id="leg-table-results">
+
+
+      
+
+
+<thead>
+    <tr>
+        <th colspan="2"></th>
+
+        <th colspan="3">Democrat</th>
+        <th colspan="3">Republican</th>
+        <th colspan="3">All</th>
+        <!--  
+ 
+<th rowspan="1" colspan="3"> vote-counts</th> -->
+         
+
+
+<th rowspan="1" colspan="99">Legislators</th>
+ 
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+  <!-- <th></th> -->
+
+  <!--  -->
+    </tr>
+    <tr>
+        <th class="sticky-column" rowspan="2">Vote Info</th>
+        <th rowspan="2">Date</th>
+        
+        
+         
+ 
+<th colspan="1" rowspan="2">yes</th>
+<th colspan="1" rowspan="2">no</th><th colspan="1" rowspan="2">not-voting</th>
+         
+ 
+<th colspan="1" rowspan="2">yes</th>
+<th colspan="1" rowspan="2">no</th><th colspan="1" rowspan="2">not-voting</th>
+         
+ 
+<th colspan="1" rowspan="2">yes</th>
+<th colspan="1" rowspan="2">no</th><th colspan="1" rowspan="2">not-voting</th>
+         
+ 
+
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Adam Neylon
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Alex Dallman
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Alex Joers
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Amaad Rivera-Wagner
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Amanda Nedweski
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Andrew Hysell
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Angela Stroud
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Angelina Cruz
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Angelito Tenorio
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Ann Roe
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Barbara Dittrich
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Ben DeSmidt
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Ben Franklin
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Bob Donovan
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Bob Wittke
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Brent Jacobson
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Brienne Brown
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Calvin Callahan
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Chanz Green
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Christian Phelps
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Christine Sinicki
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Chuck Wichgers
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Cindi Duchow
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Clint Anderson
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Clint Moses
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Dan Knodl
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Darrin Madison
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Dave Armstrong
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Dave Maxey
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Dave Murphy
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    David Steffen
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Dean Kaufert
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Deb Andraca
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Duke Tucker
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Elijah Behnke
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Francesca Hong
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Greta Neubauer
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Gus Gustafson
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Jeff Mursau
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Jenna Jacobson
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Jerry O'Connor
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Jessie Rodriguez
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Jill Billings
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Jim Piwowarczyk
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Joan Fitzgerald
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Jodi Emerson
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Joe Sheehan
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Joel Kitchens
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    John Spiros
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Joy Goeben
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Kalan Haywood
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Karen DeSanto
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Karen Hurd
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Karen Kirsch
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Kevin Petersen
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Lee Snodgrass
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Lindee Brill
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Lisa Subeck
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Lori Palmeri
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Margaret Arney
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Mark Born
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Maureen McCarville
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Mike Bare
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Nancy VanderMeer
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Pat Snyder
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Paul Melotik
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Paul Tittl
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Priscilla Prado
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Randy Udell
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Renuka Mayadev
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Rick Gundrum
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Rob Brooks
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Rob Kreibich
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Rob Summerfield
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Rob Swearingen
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Robin Vos
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Robyn Vining
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Ron Tusler
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Russell Goodwin
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Ryan Clancy
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Ryan Spaude
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Scott Allen
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Scott Krug
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Sequanna Taylor
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Shae Sortwell
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Shannon Zimmerman
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Shelia Stubbs
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Steve Doyle
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Supreme Moore Omokunde
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Sylvia Ortiz-Velez
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Tara Johnson
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Tip McGuire
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Todd Novak
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Tony Kurtz
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Travis Tranel
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Treig Pronschinske
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Tyler August
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Vinnie Miresse
+            
+                
+            </th>
+            
+        
+        
+
+            <th class="legislator-name" rowspan="1">
+
+                    Will Penterman
+            
+                
+            </th>
+            
+        
+
+        
+			</tr>
+
+            <tr>
+                 
+ 
+
+
+
+
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            D
+        
+
+        
+    </th>
+    
+
+        
+
+    <th class="legislator-party" rowspan="1">
+
+            
+
+        
+            R
+        
+
+        
+    </th>
+    
+
+            </tr>
+
+
+    
+
+   
+</thead>
+   <tbody>
+      
+
+
+
+
+
+
+
+
+<tr>
+    <td class="sticky-column row-index">
+        <p class="vote-url">
+            
+            Vote <a  href="https://docs.legis.wisconsin.gov/document/votes/2025/av0301">
+                    av0301
+            </a>
+        </p>
+        <p class="vote-title">
+            2026s1-ab1: Relating to: an income tax subtraction for qualified tips and for qualified overtime compensation; state aid for school districts; surplus refund payments; increasing funding for special education and school age parents programs; state aid to technical colleges and the technical college district revenue limit; and making an appropriation. (FE)
+            
+        </p>
+        <p class="vote-title">
+            <a href="https://docs.legis.wisconsin.gov/document/proposaltext/2025/MY6/AB1">Link</a>
+        </p>
+        
+        
+        </td>
+
+    <td>2026-05-13</td>
+    
+<!-- counts_by_party -->
+<td>1</td>
+<td>41</td>
+<td>3</td>
+
+<td>52</td>
+<td>0</td>
+<td>2</td>
+
+<td>53</td>
+    <td>41</td>
+    <td>5</td>
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+
+
+</tr>
+
+
+<tr>
+    <td class="sticky-column row-index">
+        <p class="vote-url">
+            
+            Vote <a  href="https://docs.legis.wisconsin.gov/document/votes/2025/av0302">
+                    av0302
+            </a>
+        </p>
+        <p class="vote-title">
+            2026s1-ab1: Relating to: an income tax subtraction for qualified tips and for qualified overtime compensation; state aid for school districts; surplus refund payments; increasing funding for special education and school age parents programs; state aid to technical colleges and the technical college district revenue limit; and making an appropriation. (FE)
+            
+        </p>
+        <p class="vote-title">
+            <a href="https://docs.legis.wisconsin.gov/document/proposaltext/2025/MY6/AB1">Link</a>
+        </p>
+        
+        
+        </td>
+
+    <td>2026-05-13</td>
+    
+<!-- counts_by_party -->
+<td>10</td>
+<td>32</td>
+<td>3</td>
+
+<td>51</td>
+<td>0</td>
+<td>1</td>
+
+<td>61</td>
+    <td>32</td>
+    <td>4</td>
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            not voting</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            </td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            </td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            yes</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+        
+        
+ 
+        <td class="vote-response vote-response-v">
+            
+            no</td>
+
+    
+
+
+</tr>
+
+
+   
+      </tbody>
+   
+
+</table>
+
+<div class="page-end"></div>
+</div>
+ <script>
+   
+function initDataTable() {
+    DataTable.datetime('YYYY-MMM-D');
+   new DataTable('#leg-table-results', {
+      pageLength: 10,
+      layout: {
+        topStart: 'searchBuilder',
+        // topEnd: 'paging'
+      },
+      format: 'D MMM YYYY'
+
+
+   //  columnDefs: [
+	// 	{
+	// 		targets: -1,
+	// 		visible: false
+	// 	}
+	// ]
+   ,titleRow: 1
+   // searchBuilder: {
+	// 	depthLimit: 2
+	// }
+   });
+}
+
+initDataTable();
+
+
+</script>
+
+      <div class="endpage"></div>
+
+      
+    </vstack>
+
+  </hstack>
+    </main>
+
+
+
+  </body>
+
+
+  
+
+
+
+</html>
