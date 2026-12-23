@@ -515,8 +515,13 @@ li {
   border-width: 0px;
 }
 
+#table-results_wrapper {
+  width: 95%;
+}
+
 .dt-layout-row {
   padding: 1em;
+  width: unset;
 }
 
 #table-results th {
