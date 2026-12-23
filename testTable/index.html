@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'  >
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+   <script src="/assets/js/scripts.js"></script>
+  <link rel="shortcut icon" type="image/png" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/main.css">
+  <script>
+    
+  </script>
+  
+      <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+
+    
+      
+
+  
+    <script src="https://cdn.datatables.net/3.1.8/js/dataTables.min.js"></script>
+
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/3.1.8/css/dataTables.dataTables.min.css">
+  <link href="https://cdn.datatables.net/searchbuilder/2.1.1/css/searchBuilder.dataTables.min.css" rel="stylesheet">
+ 
+  <script src="https://cdn.datatables.net/searchbuilder/2.1.1/js/dataTables.searchBuilder.min.js"></script>
+    
+<link href="https://cdn.datatables.net/datetime/2.2.0/css/dataTables.dateTime.min.css" rel="stylesheet">
+ 
+<script src="https://cdn.datatables.net/datetime/2.2.0/js/dataTables.dateTime.min.js"></script>
+
+
+
+  <!-- <link href="https://cdn.datatables.net/fixedcolumns/6.1.2/js/dataTables.fixedColumns.min.js" rel="stylesheet"> -->
+ 
+<!-- <script src="https://cdn.datatables.net/fixedcolumns/6.1.2/js/fixedColumns.dataTables.min.js"></script> -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.31.0/moment.min.js"></script>
+<link href="https://cdn.datatables.net/fixedheader/5.1.2/css/fixedHeader.dataTables.min.css" rel="stylesheet">
+ 
+<script src="https://cdn.datatables.net/fixedheader/5.1.2/js/dataTables.fixedHeader.min.js"></script>
+
+
+  <!--
+Source - https://stackoverflow.com/a/30552322
+Posted by Chris, modified by community. See post 'Timeline' for change history
+Retrieved 2026-12-08, License - CC BY-SA 3.0
+-->
+
+
+
+</head>
+<body><toolBar>
+    <span class="toolbar-text"> skin: </span>
+    <select name="theme-selector" id="theme-selector" onchange="changeTheme(this.value)">
+
+        
+
+        <option id="themeoption-purple-theme" value="purple-theme" 
+            selected
+            >purple</option>
+        
+
+        <option id="themeoption-pink-theme" value="pink-theme" >pink</option>
+        
+
+        <option id="themeoption-minimal-theme" value="minimal-theme" >boring</option>
+        
+
+</select>
+
+
+</toolBar><div class="spacer"></div>
+    <main aria-label="Content">
+        <hstack>
+
+    <vstack class="width-20percent side-bar"><vstack id="side-bar">
+      <div class="spacer"></div><sidebarWindow id="sitelinks">
+    <div class="title ico_sakura">
+
+        <!-- <a class="" rel="author" href="/">Hi! I&#39;m Kyana!</a> -->
+        <span class="sidebar-label">Site Map:</span>
+
+    </div>
+    <div class="content">
+        
+
+        <!----><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/"><div class="navigationbar">
+                Home 
+                <!-- <span> Home </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/resume/"><div class="navigationbar">
+                Resume 
+                <!-- <span> Resume </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/art/"><div class="navigationbar">
+                Art 
+                <!-- <span> Art </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/resources/"><div class="navigationbar">
+                Resources 
+                <!-- <span> Resources </span> -->
+            </div></a><!-- my_page.title != page.title  -->
+            <a class="page-link" href="/legislation/"><div class="navigationbar">
+                Wisconsin Legislation 
+                <!-- <span> Wisconsin Legislation </span> -->
+            </div></a></div>
+</sidebarWindow><div class="spacer"></div><!-- <div class="subwindow"> -->
+<sidebarWindow id="socials">
+    <div class="title ico_sakura">
+
+        <!-- <a class="" rel="author" href="/">Hi! I&#39;m Kyana!</a> -->
+        <span class="sidebar-label">Links:</span>
+
+    </div>
+    <vstack class="content">
+
+        
+            <a href="https://github.com/kyhite">
+                <div class="navigationbar">
+                
+                <svg class="svg-icon">
+                    <use xlink:href="/assets/minima-social-icons.svg#github"></use>
+                </svg> 
+                <span>GitHub</span>
+                </div>
+            
+            </a>
+        
+        <a href="https://substack.com/@citationredacted">
+        <div class="navigationbar">
+            
+                <!-- <svg class="svg-icon">
+                    <use xlink:href="/assets/iconassets/substack.png"></use>
+                </svg>  -->
+                <img class="svg-icon" src="/assets/iconassets/substack.png"/>
+                <span>
+                    Substack
+                </span>
+        </div></a>
+<!-- https://www.linkedin.com/in/kyana-burhite-641717202/ -->
+
+ <a href="https://www.linkedin.com/in/kyana-burhite-641717202/">
+        <div class="navigationbar">
+            <img class="svg-icon" src="/assets/iconassets/linkedIn.png"/>
+                <!-- <svg class="svg-icon">
+                    assets/iconassets/linkedIn.png
+                    <use xlink:href="/assets/iconassets/substack.png"></use>
+                </svg>  -->
+                <!-- <img class="svg-icon" src="/assets/iconassets/substack.png"/> -->
+                <span>
+                    LinkedIn
+                </span>
+        </div></a>
+
+
+    </vstack>
+    <!-- </div> -->
+</sidebarWindow><div class="spacer"></div>
+</vstack>
+</vstack>
+    <vstack class="width-80percent scrollable content">
+      <div class="spacer"></div>
+      
+    
+      <style>
+    /* table {
+        border-collapse: collapse;
+        width: 100%;
+        background-color: white;
+    }
+
+    .table,
+    .table th,
+    .table td {
+        border: 1px solid #ccc;
+    }
+
+    .table th,
+    .table td {
+        padding: 0.5rem;
+    }
+
+    .table th {
+        position: relative;
+        cursor: grab;
+        user-select: none;
+    }
+
+    .table th:active {
+        cursor: grabbing;
+    }
+
+    .resizer {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 5px;
+        cursor: col-resize;
+        user-select: none;
+    }
+
+    .resizer:hover,
+    .resizing {
+        border-right: 2px solid blue;
+    }
+
+    .dragging {
+        background-color: #f0f0f0;
+    } */
+</style>
+
+<div class="container mt-3">
+    <div id="table-results-container-leg" class="resizeableContainer">
+    <table id="resizeMe" class="resizable-table table table-hover">
+        <thead>
+            <tr id="header-row">
+                <th class="draggable-table" data-column="0">No.</th>
+                <th class="draggable-table" data-column="1">First name</th>
+                <th class="draggable-table" data-column="2">Last name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Andrea</td>
+                <td>Ross</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Penelope</td>
+                <td>Mills</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Sarah</td>
+                <td>Grant</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Vanessa</td>
+                <td>Roberts</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Oliver</td>
+                <td>Alsop</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Jennifer</td>
+                <td>Forsyth</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Michelle</td>
+                <td>King</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>Steven</td>
+                <td>Kelly</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>Julian</td>
+                <td>Ferguson</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>Chloe</td>
+                <td>Ince</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+    <script>
+  function ImplementresizedColumn(th, width,sourcefrom) {
+    let _dtColumn = th.dataset.dtColumn;
+    let table = th.parentElement.parentElement.parentElement;
+    
+
+    console.log(sourcefrom , ": ",width , " : ",  th.dataset.dtColumn);
+    let col = table.querySelector("colgroup").querySelector(`[data-dt-column="${_dtColumn}"]`);
+    console.log("parent? ==", col);
+    col.style.width = width;
+    col.style.minWidth = width;
+    col.style.maxWidth = width;
+
+    
+    // console.log(table.querySelector())
+
+    // th.style.setProperty('--contents-width', width);
+    new DataTable.Api('#leg-table-results').columns.adjust().draw();
+  }
+  function makeTableResizableAndSortable(table) {
+    const tableBody = table.querySelector('tbody');
+
+    // Make rows sortable
+    // const rowsSortable = new Sortable(tableBody, {
+    //   animation: 150,
+    // });
+
+    // Make columns and table header cells draggable using interact.js
+    const headers = table.querySelectorAll('th');
+    // interact(headers).draggable({
+    //   // Enable both left and right edges for dragging
+    //   edges: { left: true, right: true, bottom: false, top: false },
+    //   listeners: {
+    //     start(event) {
+    //       const target = event.target;
+    //       target.classList.add('dragging');
+    //     },
+    //     move(event) {
+    //       const target = event.target;
+    //       const dx = event.dx;
+    //       target.style.transform = `translate(${dx}px)`;
+    //     },
+    //     end(event) {
+    //       const target = event.target;
+    //       target.style.transform = '';
+    //       target.classList.remove('dragging');
+    //     },
+    //   },
+    // }).resizable({
+    //   // Enable right edge for resizing
+    //   edges: { right: true },
+    //   restrictEdges: {
+    //     outer: 'parent',
+    //   },
+    //   restrictSize: {
+    //     min: { width: 50 },
+    //   },
+    //   listeners: {
+    //     move(event) {
+    //       const target = event.target;
+    //       const width = parseFloat(target.style.width) || 0;
+    //       // target.style.width = width + event.dx + 'px';
+    //       ImplementresizedColumn(target, width, "line 49");
+    //       // target.style.setProperty('--contents-width',  width + event.dx + 'px');
+    //       // leg_data_table.columns.adjust().draw();
+    //     },
+    //   },
+    // });
+  };
+
+  function createResizableColumn (col, resizer) {
+      let x = 0;
+      let w = 0;
+
+
+      const mouseDownHandler = function (e) {
+        x = e.clientX;
+
+
+        const styles = window.getComputedStyle(col);
+        w = parseInt(styles.width, 10);
+
+
+        document.addEventListener('mousemove', mouseMoveHandler);
+        document.addEventListener('mouseup', mouseUpHandler);
+
+
+        resizer.classList.add('resizing');
+      };
+
+
+      const mouseMoveHandler = function (e) {
+        const dx = e.clientX - x;
+        let newWidth = `${w + dx}px`;
+        // col.style.width = 
+        ImplementresizedColumn(col, newWidth, "line 82");
+
+        // col.style.setProperty('--contents-width',  `${w + dx}px`);
+        // new DataTable.Api('#leg-table-results').columns.adjust().draw();
+      };
+
+
+      const mouseUpHandler = function () {
+        resizer.classList.remove('resizing');
+        document.removeEventListener('mousemove', mouseMoveHandler);
+        document.removeEventListener('mouseup', mouseUpHandler);
+      };
+
+
+      resizer.addEventListener('mousedown', mouseDownHandler);
+    };
+
+  function createResizableTable(table) {
+      const cols = table.querySelectorAll('th');
+      [].forEach.call(cols, function (col) {
+        // Add a resizer element to the column
+        const resizer = document.createElement('div');
+        resizer.classList.add('resizer');
+
+
+        // Set the height
+        resizer.style.height = `${table.offsetHeight}px`;
+
+
+        col.appendChild(resizer);
+
+
+        createResizableColumn(col, resizer);
+      });
+    };
+
+
+function setUpResizeableTables(selector) {
+  const tables = document.querySelectorAll(selector);
+    tables.forEach(function (table) {
+      makeTableResizableAndSortable(table);
+    });
+
+}
+  document.addEventListener('DOMContentLoaded', function () {
+
+  setUpResizeableTables('.resizable-table');
+
+  createResizableTable(document.getElementById('resizeMe'));
+    // const tables = document.querySelectorAll('.resizable-table');
+    // tables.forEach(function (table) {
+    //   makeTableResizableAndSortable(table);
+    // });
+  });
+
+
+
+  // document.addEventListener('DOMContentLoaded', function () {
+    
+
+
+    
+
+
+    
+  // });
+
+
+</script>
+</div>
+
+
+      <div class="endpage"></div>
+
+      
+    </vstack>
+
+  </hstack>
+    </main>
+
+
+
+  </body>
+
+
+  
+
+
+
+</html>
